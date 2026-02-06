@@ -1,0 +1,19 @@
+{
+  "title": "Tools",
+  "intro": "Curated tools to accelerate research, experimentation, and lifecycle engagement.",
+  "tools": [
+    {
+      "name": "Growth Brief",
+      "purpose": "Auto-summarizes user feedback and flags growth opportunities."
+    },
+    {
+      "name": "Experiment Tracker",
+      "purpose": "Keeps hypotheses, results, and learnings aligned across teams."
+    },
+    {
+      "name": "Retention Radar",
+      "purpose": "Monitors lifecycle signals and highlights churn risk."
+    }
+  ],
+  "cta": "Explore the Product Growth AI tools library."
+}

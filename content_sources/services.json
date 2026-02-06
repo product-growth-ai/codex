@@ -1,0 +1,19 @@
+{
+  "title": "Services",
+  "intro": "Hands-on support for research, strategy, and execution.",
+  "offers": [
+    {
+      "name": "Growth Strategy Sprint",
+      "detail": "2-week sprint to define north-star metrics and prioritized bets."
+    },
+    {
+      "name": "Lifecycle Optimization",
+      "detail": "Targeted activation and retention initiatives with measurable impact."
+    },
+    {
+      "name": "Experimentation Ops",
+      "detail": "Systems and cadence to ship experiments every week."
+    }
+  ],
+  "cta": "Book a consult to align services with your growth goals."
+}

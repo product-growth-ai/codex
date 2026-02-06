@@ -1,0 +1,19 @@
+{
+  "title": "Daily Insights",
+  "intro": "AI-powered research and trend analysis to help product teams move faster.",
+  "items": [
+    {
+      "headline": "Activation lift with micro-commitments",
+      "summary": "Short, low-friction prompts increased trial activation by 14% for a B2B workflow tool."
+    },
+    {
+      "headline": "Pricing page clarity",
+      "summary": "Replacing feature lists with outcome-led copy reduced sales cycle time by 9%."
+    },
+    {
+      "headline": "Retention playbooks",
+      "summary": "Weekly success recaps improved 30-day retention for a productivity suite."
+    }
+  ],
+  "cta": "Subscribe for daily, AI-researched product growth insights."
+}

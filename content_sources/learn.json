@@ -1,0 +1,19 @@
+{
+  "title": "Learn",
+  "intro": "Structured lessons and playbooks to move from idea to growth outcomes.",
+  "modules": [
+    {
+      "name": "Foundations",
+      "focus": "Growth loops, retention math, and qualitative discovery."
+    },
+    {
+      "name": "Experimentation",
+      "focus": "Hypothesis framing, experimentation velocity, and decision hygiene."
+    },
+    {
+      "name": "Lifecycle",
+      "focus": "Activation, engagement, expansion, and churn prevention."
+    }
+  ],
+  "cta": "Start the learning track for structured growth mastery."
+}

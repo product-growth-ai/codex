@@ -1,0 +1,19 @@
+{
+  "title": "Meeting Prep",
+  "intro": "Reusable agendas and research briefs for high-impact growth meetings.",
+  "agenda": [
+    {
+      "section": "Metrics review",
+      "details": "North-star progress, activation funnel, and retention trends."
+    },
+    {
+      "section": "Insights",
+      "details": "Top customer feedback, competitive moves, and AI research notes."
+    },
+    {
+      "section": "Decisions",
+      "details": "Experiments to start, stop, or scale with owners and timelines."
+    }
+  ],
+  "cta": "Use the meeting prep kit to keep growth teams aligned."
+}
